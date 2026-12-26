@@ -1,5 +1,7 @@
 # A discrete width potential for Wigner 6j probabilities
 
+[Exchangeable chains in the companion notes](formal/2026-12-27/README.md) · Lean supplement of 27 December 2026.
+
 **Revision of 26 December 2026.** The finite potential also appears in [Three Cuts, Theorem 2.1](https://github.com/alirezmota-zo/wigner-6j-three-cuts/blob/4f1465aede44c5ec7bfac29b4a77d4b0f0fc2f40/ThreeCuts-revised.pdf). The four-terminal cut optimum specializes [The cost of sharing a bit, Theorem 3.3](https://github.com/alirezmota-zo/cost-of-sharing-a-bit/blob/4333f65fbc029692a64ceccf6b2749a91673fe9d/cost_of_sharing_a_bit.pdf) using the parsimonious property of Goemans and Bertsimas. The notes identify both classical Farey terms and distinguish the exchangeable-step averaging argument from the random-walk corollary. The earlier Width-6j files are preserved.
 
 **Ali Reza Motavalli** · Independent researcher · [ORCID 0009-0002-7640-125X](https://orcid.org/0009-0002-7640-125X)  
