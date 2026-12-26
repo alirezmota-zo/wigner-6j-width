@@ -56,3 +56,7 @@ This work by Ali Reza Motavalli is licensed under [Creative Commons Attribution 
 OpenAI Codex assisted with the citation review, editing and typesetting of this revision. The [revision record](REVISION-2026-12-26.md) distinguishes these edits from the earlier proof checks. The original contribution disclosures remain in the manuscripts.
 
 The separate WidthComparison folder contains five additional Lean 4.34.1 checks for the attribution discussion. Starting from degree-one equations on four terminals, they verify equality of opposite capacities, the cut inequalities, the half-tour decomposition and its cost identity. A fifth checks the exchangeable weight after the binomial identity. All five compiled with warnings as errors and passed native and fresh kernel replay. The external parsimonious property, the quantum conversion step, exchangeability and integration, and the Farey asymptotics remain outside those checks.
+
+---
+
+[Voluntary gifts](https://alirezmota-zo.github.io/donate)
