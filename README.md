@@ -1,6 +1,6 @@
 # A discrete width potential for Wigner 6j probabilities
 
-[Exchangeable chains in the companion notes](formal/2026-12-27/README.md) · Lean supplement of 27 December 2026.
+**Companion notes revised 27 December 2026.** [Note 06](Width-6j-Companion-Notes.pdf) gives the vector width argument by permutation averaging. Its [Lean supplement](formal/2026-12-27/README.md) proves the scalar maximum identity for exchangeable real increments. The scaled corollary assumes the projection identities. Note 09 derives both width terms from [Kanemitsu (1978), Theorem 3, equation (43)](https://www.math.okayama-u.ac.jp/mjou/mjou1-46/mjou_pdf/mjou_20/mjou_20_101.pdf#page=13) and also gives a direct calculation.
 
 **Revision of 26 December 2026.** The finite potential also appears in [Three Cuts, Theorem 2.1](https://github.com/alirezmota-zo/wigner-6j-three-cuts/blob/4f1465aede44c5ec7bfac29b4a77d4b0f0fc2f40/ThreeCuts-revised.pdf). The four-terminal cut optimum specializes [The cost of sharing a bit, Theorem 3.3](https://github.com/alirezmota-zo/cost-of-sharing-a-bit/blob/4333f65fbc029692a64ceccf6b2749a91673fe9d/cost_of_sharing_a_bit.pdf) using the parsimonious property of Goemans and Bertsimas. The notes identify both classical Farey terms and distinguish the exchangeable-step averaging argument from the random-walk corollary. The earlier Width-6j files are preserved.
 

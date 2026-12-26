@@ -1,6 +1,14 @@
-# Verification scope — quantitative width revision (25 December 2026)
+# Verification scope
 
-Unrefereed preprint. Historical priority is not established. The
+## Companion notes · 27 December 2026
+
+The current seven-page notes and their source are in the quantitative bundle as `RevisedPaper/CompanionNotes.pdf` and `RevisedPaper/CompanionNotes.tex`. The six-page count in the 25 December review record describes that earlier draft. The extracted original body is preserved separately.
+
+The [Lean supplement](formal/2026-12-27/README.md) proves the scalar maximum identity for integrable exchangeable coordinates in Note 06. Its width corollary assumes the scaled projection integrals. The Gaussian projection, vector averaging, subset count, asymptotic estimates and the Farey calculation in Note 09 are written arguments.
+
+## Quantitative width revision · 25 December 2026
+
+Unrefereed preprint. The
 original ten modules, 61 selected axiom reports, exact and numerical
 experiments, figures and source remain available unchanged, both as
 the original archive and within the revised archive. The historic
