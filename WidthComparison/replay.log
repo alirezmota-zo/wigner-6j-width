@@ -1,0 +1,8 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'WidthComparison.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthComparison.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthComparison.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthComparison.tourCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthComparison.subsetWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WidthComparison
+replaying WidthComparison with --fresh

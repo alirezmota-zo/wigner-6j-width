@@ -1,7 +1,9 @@
 # A discrete width potential for Wigner 6j probabilities
 
+**Revision of 26 December 2026.** The finite potential also appears in [Three Cuts, Theorem 2.1](https://github.com/alirezmota-zo/wigner-6j-three-cuts/blob/4f1465aede44c5ec7bfac29b4a77d4b0f0fc2f40/ThreeCuts-revised.pdf). The four-terminal cut optimum specializes [The cost of sharing a bit, Theorem 3.3](https://github.com/alirezmota-zo/cost-of-sharing-a-bit/blob/4333f65fbc029692a64ceccf6b2749a91673fe9d/cost_of_sharing_a_bit.pdf) using the parsimonious property of Goemans and Bertsimas. The notes identify both classical Farey terms and distinguish the exchangeable-step averaging argument from the random-walk corollary. The earlier Width-6j files are preserved.
+
 **Ali Reza Motavalli** · Independent researcher · [ORCID 0009-0002-7640-125X](https://orcid.org/0009-0002-7640-125X)  
-Unrefereed preprint, revised 25 December 2026.
+Unrefereed preprint, revised 26 December 2026.
 
 - [Current focused manuscript (PDF)](Width-6j-Quantitative.pdf)
 - [Complete source, companion notes and reproducibility archive (ZIP)](Width-6j-Quantitative-Proof-Bundle.zip)
@@ -38,10 +40,17 @@ Original [manuscript](Width-6j.pdf), [source and verification archive](Width-6j-
 and [README](README-original.md) remain byte-for-byte unchanged from
 commit 5c52dcd9b07e38d1270b70bc46fea80c99b7a854.
 
-The author contributed to problem selection, critical interrogation of
-intermediate arguments, and direction of solution strategies. OpenAI
+The author contributed to problem selection, critical interrogation of intermediate arguments, and the direction of solution strategies.
+
+**AI assistance.**  OpenAI
 ChatGPT and Codex assisted with mathematical development, formalization,
 computation and drafting; Google Gemini assisted with mathematical
-critique and refinement. Historical priority is not asserted.
+critique and refinement.
 
 This work by Ali Reza Motavalli is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+## Revision record
+
+OpenAI Codex assisted with the citation review, editing and typesetting of this revision. The [revision record](REVISION-2026-12-26.md) distinguishes these edits from the earlier proof checks. The original contribution disclosures remain in the manuscripts.
+
+The separate WidthComparison folder contains five additional Lean 4.34.1 checks for the attribution discussion. Starting from degree-one equations on four terminals, they verify equality of opposite capacities, the cut inequalities, the half-tour decomposition and its cost identity. A fifth checks the exchangeable weight after the binomial identity. All five compiled with warnings as errors and passed native and fresh kernel replay. The external parsimonious property, the quantum conversion step, exchangeability and integration, and the Farey asymptotics remain outside those checks.
